@@ -1,0 +1,93 @@
+/* Custom CSS untuk Modifikasi Bootstrap */
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Mengatur lebar maksimal konten agar rapi di tengah layar laptop */
+.max-width-container {
+    max-width: 800px;
+}
+
+/* Desain Header Utama */
+.hero-section {
+    background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+    color: white;
+    padding: 60px 0;
+}
+
+/* Desain Foto Profil */
+.profile-img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border: 5px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+}
+
+/* Efek Link LinkedIn */
+.hover-link {
+    transition: opacity 0.2s;
+}
+.hover-link:hover {
+    opacity: 0.8;
+}
+
+/* Desain Kartu (Card) */
+.card-custom {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    margin-bottom: 24px;
+    background-color: #ffffff;
+}
+
+/* Desain Judul Setiap Section */
+.section-title {
+    color: #0a58ca;
+    font-weight: 700;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Desain Elemen Garis Waktu (Timeline) Pengalaman Kerja */
+.timeline-item {
+    position: relative;
+    padding-left: 24px;
+    border-left: 2px solid #0d6efd;
+    margin-bottom: 25px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -7px;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    background-color: #0d6efd;
+    border-radius: 50%;
+}
+
+/* Desain Tombol Badge Keahlian (Skills) */
+.badge-skill {
+    background-color: #f1f3f5;
+    color: #495057;
+    border: 1px solid #dee2e6;
+    padding: 8px 14px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border-radius: 8px;
+}
+
+.badge-skill:hover {
+    background-color: #e9ecef;
+    color: #212529;
+}
